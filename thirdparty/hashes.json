@@ -57,8 +57,8 @@
   "filters:windivert_part.wireguard.txt": "da68586267462b29e3e370203ce0369ae2baa25a07aa2deab5fb44d69fef27be",
   "lists:zapret-hosts-google.txt": "f83a38144f7f65f51dc4996414ec8b6b6eef29524e6a8cfe0ec15078c9699dc1",
   "lists:zapret-hosts-user-exclude.txt": "a936407e2c580797a544656055eb6205fb77b90aa6eff2515de99b5c025c9247",
-  "lists:zapret-ip-user.txt": "ced937d5b4b1bc7c963aebc1913c0cc9499c146a332f7fefbd66d3ab910fa7ec",
-  "modules:curl-impersonate/curl-impersonate.exe": "9478def09ffaf6fff9ae54a3487bb3fa890af712f5a9a7a852772a2a377056e1",
+  "lists:zapret-ip-user.txt": "314fbf85e5231a69fcbd27b82f953bb4f6ce5eb5b485905e30baaabd7905b1a5",
+  "modules:curl-impersonate/curl-impersonate.exe": "efe58f6cf7e7665e70ba6590594db3b661daa57c50d32a1feb256c6164a4c148",
   "modules:dnscrypt-proxy/dnscrypt-proxy.exe": "ab2f8cef13c0ad58c991201edb1021fcfe579c18c748dd23d314e3de8123166e",
   "modules:tg-ws-proxy-rs/tg-ws-proxy.exe": "c9c0e78e0e16f07212016476ca6f096410ebcde8c67f3dda6d8c3a97e94fc9ec"
 }
