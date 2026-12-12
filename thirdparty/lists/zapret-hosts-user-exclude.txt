@@ -794,6 +794,7 @@ makeronline.com
 nstool.netease.com
 #################################### Xmey
 xmeye.org
+xiaozhi.me
 xmsecu.com
 jftechws.com
 ####################################
