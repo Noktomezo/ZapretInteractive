@@ -57,7 +57,7 @@
   "filters:windivert_part.wireguard.txt": "da68586267462b29e3e370203ce0369ae2baa25a07aa2deab5fb44d69fef27be",
   "lists:zapret-hosts-google.txt": "f83a38144f7f65f51dc4996414ec8b6b6eef29524e6a8cfe0ec15078c9699dc1",
   "lists:zapret-hosts-user-exclude.txt": "bb1466461e80ead14aa344300e11234abfa9aefac886e118fc9d21c1d7faee2b",
-  "lists:zapret-ip-user.txt": "38b1843c6e803f1285fc1525429b483cf12e774a0dbf42072ed43453c6d69981",
+  "lists:zapret-ip-user.txt": "a54ce2a2e9b04785887dca9ebb9de107c87a698b4dbaa5246f71be29a955d10a",
   "modules:curl-impersonate/curl-impersonate.exe": "efe58f6cf7e7665e70ba6590594db3b661daa57c50d32a1feb256c6164a4c148",
   "modules:dnscrypt-proxy/dnscrypt-proxy.exe": "54e137c63cc2d16ea11587f0bfabe301dc6ac5eace2d5031f6bafaf2b0ca131e",
   "modules:tg-ws-proxy-rs/tg-ws-proxy.exe": "3c58f40e0aaba0b689daf33eb0b91c7041bde023398a9440cdd134542cfb49da"
